@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Login</string>
+    <string name="text_password">Password</string>
+    <string name="text_welcome">Welcome back</string>
+    <string name="text_email">Email</string>
+    <string name="text_remember">Remember me</string>
+    <string name="text_login">Login</string>
+    <string name="text_forgot_password">Forgot password?</string>
+    <string name="text_sign_up">Sign Up</string>
+    <string name="text_ayuda">Ayuda</string>
+
+    <string name="text_name">Full Name</string>
+    <string name="text_student_id">Student ID</string>
+
+    <string name="text_forgot_your_password">Forgot your password?</string>
+    <string name="text_messeger_password">Enter the email associated with your account and we´ll send an email with instructions to reset your password. </string>
+    <string name="text_link">Send Reset Link</string>
+</resources>
